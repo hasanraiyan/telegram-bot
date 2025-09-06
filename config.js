@@ -6,11 +6,13 @@ export const config = {
   telegramBotToken: process.env.TELEGRAM_BOT_TOKEN,
   openaiApiKey: process.env.OPENAI_API_KEY,
   openaiBaseUrl: process.env.OPENAI_BASE_URL,
+  openaiModel: process.env.OPENAI_MODEL,
   allowedUserId: process.env.ALLOWED_USER_ID,
-  
+  debug: process.env.DEBUG === 'true',
+
 };
 
-if (!config.telegramBotToken || !config.openaiApiKey || !config.allowedUserId) {
+if (!config.telegramBotToken || !config.openaiApiKey || !config.openaiModel || !config.allowedUserId) {
   console.error('Missing required environment variables. Please check your .env file.');
   process.exit(1);
 }
