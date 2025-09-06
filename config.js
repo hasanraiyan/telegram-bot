@@ -9,6 +9,7 @@ export const config = {
   openaiModel: process.env.OPENAI_MODEL,
   allowedUserId: process.env.ALLOWED_USER_ID,
   debug: process.env.DEBUG === 'true',
+  tavilyApiKey: process.env.TAVILY_API_KEY,
 
 };
 
